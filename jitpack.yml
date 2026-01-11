@@ -1,0 +1,6 @@
+jdk:
+  - openjdk17 # or openjdk21 depending on your toolchain
+before_install:
+  - chmod +x gradlew
+install:
+  - ./gradlew publishToMavenLocal -Dmaven.repo.local=$HOME/.m2/repository
