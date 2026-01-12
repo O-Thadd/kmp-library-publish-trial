@@ -10,7 +10,7 @@ plugins {
 }
 
 group = "com.github.O-Thadd"
-version = "1.0.0"
+version = "1.0.2"
 
 kotlin {
 
